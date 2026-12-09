@@ -31,15 +31,3 @@ jupyter notebook
 ```
 
 Em seguida, abra o notebook desejado e execute todas as células em ordem.
-
-## Principais Resultados
-
-| Métrica | FIR (Hamming) | IIR (Butterworth) |
-|---|---|---|
-| Ordem | 40 | 4 |
-| Atenuação mínima (f ≥ 25 Hz) | 51.16 dB | 48.56 dB |
-| MSE (entrada: 1.8866) | 0.0297 | 0.0265 |
-| SNR (entrada: 7.02 dB) | 25.14 dB | 25.61 dB |
-| Multiplicações por amostra | 41 | 9 |
-
-Os dois filtros atenderam às especificações. O IIR Butterworth foi escolhido para a aplicação pelo menor custo computacional, enquanto o FIR se destaca pela fase linear.
